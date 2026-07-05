@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBuddy AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>🚀 CodeBuddy AI</h1>
+        <p>Multi-Model AI Development Assistant</p>
+        <div class="badge-container">
+            <span class="badge">DeepSeek-V3</span>
+            <span class="badge">DeepSeek-R1</span>
+            <span class="badge">GitHub Intelligence</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="prompt-section">
+            <textarea id="prompt" placeholder="Create a FastAPI CRUD API for managing books..."></textarea>
+
+            <div class="examples-title">💡 Try Example Prompts</div>
+            <div class="examples">
+                <button class="example-btn">FastAPI CRUD API</button>
+                <button class="example-btn">JWT Authentication</button>
+                <button class="example-btn">Web Scraper</button>
+                <button class="example-btn">Pandas Analysis</button>
+            </div>
+
+            <button id="generateBtn">Generate Code</button>
+        </section>
+
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Generating code...</p>
+        </div>
+
+        <div id="errorBox" class="error hidden"></div>
+
+        <section id="resultSection" class="hidden">
+            <div class="title-bar">
+                <h2 id="title"></h2>
+                <button id="downloadBtn">Download Code</button>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h3>Generated Python Code</h3></div>
+                <textarea id="codeBlock" class="code-editor" spellcheck="false"></textarea>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h3>Documentation</h3></div>
+                <div id="documentation"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h3>Example Usage</h3></div>
+                <div id="exampleUsage"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h3>Explanation</h3></div>
+                <div id="explanation"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h3>Open Source References</h3></div>
+                <div id="references"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
